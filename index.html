@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#091322">
+  <meta name="description" content="Faro es una aplicación de escritorio para crear servidores de Minecraft Java, gestionar mods y guardar copias de tus mundos en tu PC.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Faro · Servidores de juego en casa</title>
+  <link rel="alternate" hreflang="es" href="./">
+  <link rel="alternate" hreflang="en" href="en.html">
+  <link rel="icon" href="assets/faro.svg">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body id="top">
+  <header class="frame">
+    <a class="brand" href="#top"><img width="38" height="38" src="assets/faro.svg" alt=""> Faro</a>
+    <nav aria-label="Principal">
+      <a class="jump" href="#tour">Recorrido</a>
+      <a class="jump" href="#curseforge">CurseForge</a>
+      <a href="https://github.com/Tenodakume23/faro">GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <a class="lang" href="en.html" lang="en" hreflang="en">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+        English
+      </a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero frame">
+      <img class="coast" src="assets/costa.svg" width="1000" height="600" alt="">
+      <div class="intro">
+        <p class="eyebrow"><span class="win" aria-hidden="true"></span> Windows 11 <b>·</b> Faro 0.5.0</p>
+        <h1>Tus mundos,<br><em>en casa.</em></h1>
+        <p class="summary">Faro es una aplicación de escritorio para crear servidores de Minecraft Java, gestionar mods y guardar copias de tus mundos en tu PC.</p>
+        <a class="primary" href="#tour">Explorar Faro <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+      </div>
+    </section>
+    <section class="tour frame" id="tour">
+      <div class="intro-tour">
+        <p class="eyebrow">Recorrido por la aplicación</p>
+        <h2>Faro en imágenes</h2>
+      </div>
+      <fieldset>
+        <legend class="sr">Elige una captura de pantalla</legend>
+        <input class="sr" type="radio" name="screen" id="biblioteca" checked>
+        <label for="biblioteca"><span class="num">01</span><span><strong>Biblioteca</strong><span>Encuentra tus mundos y separa las pruebas de las partidas con amigos.</span></span></label>
+        <figure>
+          <a class="photo" href="assets/biblioteca.png" target="_blank" rel="noopener" aria-label="Ampliar · Biblioteca de Faro con tres servidores de ejemplo">
+            <img src="assets/biblioteca.png" alt="Biblioteca de Faro con tres servidores de ejemplo" width="1366" height="768">
+          </a>
+          <figcaption>Captura de prueba · Biblioteca <a href="assets/biblioteca.png" target="_blank" rel="noopener">Ampliar <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></figcaption>
+        </figure>
+        <input class="sr" type="radio" name="screen" id="version">
+        <label for="version"><span class="num">02</span><span><strong>Versión de juego</strong><span>Elige la versión de Minecraft Java que usa tu grupo antes de crear el servidor.</span></span></label>
+        <figure>
+          <a class="photo" href="assets/version.png" target="_blank" rel="noopener" aria-label="Ampliar · Selector de versiones de Minecraft Java">
+            <img src="assets/version.png" alt="Selector de versiones de Minecraft Java" width="1366" height="768">
+          </a>
+          <figcaption>Captura de prueba · Versión de juego <a href="assets/version.png" target="_blank" rel="noopener">Ampliar <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></figcaption>
+        </figure>
+        <input class="sr" type="radio" name="screen" id="modpack">
+        <label for="modpack"><span class="num">03</span><span><strong>Mods y modpacks</strong><span>Crea un mundo nuevo con un perfil instalado, como COBBLEVERSE para Fabric.</span></span></label>
+        <figure>
+          <a class="photo" href="assets/modpack.png" target="_blank" rel="noopener" aria-label="Ampliar · Configuración de un mundo de prueba con un modpack local">
+            <img src="assets/modpack.png" alt="Configuración de un mundo de prueba con un modpack local" width="1366" height="768">
+          </a>
+          <figcaption>Captura de prueba · Mods y modpacks <a href="assets/modpack.png" target="_blank" rel="noopener">Ampliar <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></figcaption>
+        </figure>
+      </fieldset>
+    </section>
+    <section class="integration frame" id="curseforge">
+      <div>
+        <p class="eyebrow">Integración prevista</p>
+        <h2>CurseForge</h2>
+        <p class="note">El acceso al catálogo en línea requiere aprobación de la API. Los perfiles locales se pueden usar por separado.</p>
+      </div>
+      <div class="detail">
+        <h3>Encontrar mods compatibles</h3>
+        <p>La integración permitirá buscar proyectos de Minecraft, filtrar archivos por versión y revisar las dependencias necesarias antes de instalar un mod en el servidor.</p>
+        <h3>Respetar las decisiones de los autores</h3>
+        <p>Faro mostrará los autores y enlazará a las páginas oficiales. Solo descargará archivos si el autor permite la distribución a través de la API. En caso contrario, ofrecerá un enlace al proyecto original.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="frame">
+    <a class="brand" href="#top"><img width="38" height="38" src="assets/faro.svg" alt=""> Faro</a>
+    <p>Proyecto personal sin fines comerciales. Esta web solo muestra la aplicación. El programa, su código y las partidas son privados. Faro no redistribuye mods.</p>
+    <a class="repo" href="https://github.com/Tenodakume23/faro">Ver en GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </footer>
+</body>
+</html>

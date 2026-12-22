@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#091322">
+  <meta name="description" content="Faro is a desktop app for creating Minecraft Java servers, managing mods and backing up your worlds on your PC.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Faro · Game servers at home</title>
+  <link rel="alternate" hreflang="es" href="./">
+  <link rel="alternate" hreflang="en" href="en.html">
+  <link rel="icon" href="assets/faro.svg">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body id="top">
+  <header class="frame">
+    <a class="brand" href="#top"><img width="38" height="38" src="assets/faro.svg" alt=""> Faro</a>
+    <nav aria-label="Main">
+      <a class="jump" href="#tour">Tour</a>
+      <a class="jump" href="#curseforge">CurseForge</a>
+      <a href="https://github.com/Tenodakume23/faro">GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <a class="lang" href="index.html" lang="es" hreflang="es">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+        Español
+      </a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero frame">
+      <img class="coast" src="assets/costa.svg" width="1000" height="600" alt="">
+      <div class="intro">
+        <p class="eyebrow"><span class="win" aria-hidden="true"></span> Windows 11 <b>·</b> Faro 0.5.0</p>
+        <h1>Your worlds,<br><em>at home.</em></h1>
+        <p class="summary">Faro is a desktop app for creating Minecraft Java servers, managing mods and backing up your worlds on your PC.</p>
+        <a class="primary" href="#tour">Explore Faro <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+      </div>
+    </section>
+    <section class="tour frame" id="tour">
+      <div class="intro-tour">
+        <p class="eyebrow">Desktop app tour</p>
+        <h2>Inside Faro</h2>
+      </div>
+      <fieldset>
+        <legend class="sr">Choose a screenshot</legend>
+        <input class="sr" type="radio" name="screen" id="biblioteca" checked>
+        <label for="biblioteca"><span class="num">01</span><span><strong>Library</strong><span>Keep test servers separate from the worlds you play with friends.</span></span></label>
+        <figure>
+          <a class="photo" href="assets/biblioteca.png" target="_blank" rel="noopener" aria-label="Enlarge · Faro library with three sample servers">
+            <img src="assets/biblioteca.png" alt="Faro library with three sample servers" width="1366" height="768">
+          </a>
+          <figcaption>Test environment · Library <a href="assets/biblioteca.png" target="_blank" rel="noopener">Enlarge <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></figcaption>
+        </figure>
+        <input class="sr" type="radio" name="screen" id="version">
+        <label for="version"><span class="num">02</span><span><strong>Game version</strong><span>Pick the Minecraft Java version your friends use before creating a server.</span></span></label>
+        <figure>
+          <a class="photo" href="assets/version.png" target="_blank" rel="noopener" aria-label="Enlarge · Minecraft Java version picker">
+            <img src="assets/version.png" alt="Minecraft Java version picker" width="1366" height="768">
+          </a>
+          <figcaption>Test environment · Game version <a href="assets/version.png" target="_blank" rel="noopener">Enlarge <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></figcaption>
+        </figure>
+        <input class="sr" type="radio" name="screen" id="modpack">
+        <label for="modpack"><span class="num">03</span><span><strong>Mods and modpacks</strong><span>Start a fresh world using an installed profile, such as COBBLEVERSE for Fabric.</span></span></label>
+        <figure>
+          <a class="photo" href="assets/modpack.png" target="_blank" rel="noopener" aria-label="Enlarge · Setting up a sample world with a local modpack">
+            <img src="assets/modpack.png" alt="Setting up a sample world with a local modpack" width="1366" height="768">
+          </a>
+          <figcaption>Test environment · Mods and modpacks <a href="assets/modpack.png" target="_blank" rel="noopener">Enlarge <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></figcaption>
+        </figure>
+      </fieldset>
+    </section>
+    <section class="integration frame" id="curseforge">
+      <div>
+        <p class="eyebrow">Planned integration</p>
+        <h2>CurseForge</h2>
+        <p class="note">Online catalog access requires API approval. Installed local profiles can be used independently.</p>
+      </div>
+      <div class="detail">
+        <h3>Finding compatible mods</h3>
+        <p>The integration will let the owner search Minecraft projects, filter files by game version and review required dependencies before installing a mod on a server.</p>
+        <h3>Respecting creators’ choices</h3>
+        <p>Faro will credit authors and link to official project pages. It will only download files when the author allows distribution through the API. Otherwise, it will direct the user to the original project page.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="frame">
+    <a class="brand" href="#top"><img width="38" height="38" src="assets/faro.svg" alt=""> Faro</a>
+    <p>Personal, non-commercial project. This site is a showcase only. The app, its source code and game data are private. Faro does not redistribute mods.</p>
+    <a class="repo" href="https://github.com/Tenodakume23/faro">View on GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </footer>
+</body>
+</html>
